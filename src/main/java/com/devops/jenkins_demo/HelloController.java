@@ -8,6 +8,6 @@ public class HelloController {
 
 	@GetMapping("/")
 	public String hello() {
-		return "Welcomet to Jenkins CI/CD Pipeline Demo!";
+		return "Welcome to Jenkins CI/CD Pipeline Demo!";
 	}
 }

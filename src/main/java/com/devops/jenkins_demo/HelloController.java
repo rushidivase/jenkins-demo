@@ -8,6 +8,7 @@ public class HelloController {
 
 	@GetMapping("/")
 	public String hello() {
+		int unusedVariable=100;
 		return "Version 2- Automatically Deployed by Jenkins!";
 	}
 }
